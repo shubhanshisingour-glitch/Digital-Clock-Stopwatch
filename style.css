@@ -1,0 +1,104 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+/* Body */
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    padding:20px;
+}
+
+/* Main Container */
+.container{
+    background:white;
+    width:100%;
+    max-width:500px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+/* Headings */
+h1{
+    margin-bottom:20px;
+    color:#333;
+}
+
+h2{
+    margin-bottom:10px;
+    color:#555;
+}
+
+/* Clock */
+#clock{
+    font-size:40px;
+    font-weight:bold;
+    color:#0077ff;
+    margin-bottom:30px;
+}
+
+/* Stopwatch */
+#stopwatch{
+    font-size:40px;
+    font-weight:bold;
+    color:#222;
+    margin-bottom:20px;
+}
+
+/* Buttons */
+.buttons{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+#startBtn{
+    background:#28a745;
+    color:white;
+}
+
+#stopBtn{
+    background:#dc3545;
+    color:white;
+}
+
+#resetBtn{
+    background:#007bff;
+    color:white;
+}
+
+/* Responsive */
+@media(max-width:500px){
+
+    #clock,
+    #stopwatch{
+        font-size:30px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+}
